@@ -1,0 +1,10 @@
+step,n
+Records originating in ADNI-GO/ADNI-2,1699
+  assigned to a diagnostic arm at screening,1440
+"  CN, EMCI, LMCI or AD arm (SMC arm excluded)",1272
+  enrolled (screened but not enrolled excluded),814
+    with ADNI-MEM and ADNI-EF,808
+    and APOE genotype,798
+    and baseline FDG PET,787
+    and baseline florbetapir PET,781
+    and FreeSurfer volumes passing quality control (complete cases),630

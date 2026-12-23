@@ -1,0 +1,44 @@
+a,b,EIP_jitter,EIP_bootstrap,draws,families
+Age,Hippocampus,1.0,0.992,110,frank 100%
+Age,Thalamus,1.0,0.711,110,gaussian 100%
+Hippocampus,Thalamus,1.0,1.0,110,gaussian 100%
+Putamen,Thalamus,1.0,0.971,110,gaussian 100%
+Putamen,Precuneus,1.0,0.743,110,frank 100%
+ExecFun,FDG,1.0,0.626,110,joe180 100%
+Memory,Precuneus,1.0,0.692,110,gumbel180 100%
+Memory,Hippocampus,1.0,1.0,110,frank 100%
+Memory,ExecFun,1.0,1.0,110,gaussian 100%
+Memory,FDG,1.0,0.999,110,clayton 100%
+Memory,Amyloid,1.0,1.0,110,frank 100%
+PCC,Precuneus,1.0,0.789,110,gaussian 100%
+Caudate,Putamen,1.0,1.0,110,gaussian 100%
+Hippocampus,Precuneus,1.0,0.961,110,frank 100%
+Hippocampus,Putamen,1.0,0.999,110,gaussian 100%
+FDG,Hippocampus,1.0,0.462,110,frank 100%
+Hippocampus,Caudate,1.0,0.979,110,gumbel270 100%
+Amyloid,FDG,1.0,0.996,110,gaussian 100%
+APOE4,Amyloid,1.0,1.0,110,frank 100%
+Hippocampus,PCC,1.0,0.731,110,frank 100%
+Sex,Thalamus,0.990909090909091,0.764,110,frank 98%; gaussian 2%
+Education,ExecFun,0.9636363636363636,0.769,110,gaussian 73%; frank 27%
+Sex,Hippocampus,0.7272727272727273,0.605,110,clayton180 46%; frank 38%; gumbel 9%
+Memory,APOE4,0.6363636363636364,0.536,110,frank 37%; clayton180 29%; gaussian 11%
+Sex,Education,0.045454545454545456,0.207,110,frank 100%
+Age,Memory,0.0,0.126,110,
+Age,Putamen,0.0,0.127,110,
+Sex,Caudate,0.0,0.069,110,
+Sex,Amyloid,0.0,0.075,110,
+Sex,ExecFun,0.0,0.071,110,
+Sex,Memory,0.0,0.136,110,
+Age,Precuneus,0.0,0.161,110,
+Memory,Putamen,0.0,0.057,110,
+Education,Caudate,0.0,0.072,110,
+Education,Memory,0.0,0.12,110,
+ExecFun,Precuneus,0.0,0.128,110,
+ExecFun,Amyloid,0.0,0.154,110,
+Memory,Thalamus,0.0,0.062,110,
+Memory,PCC,0.0,0.212,110,
+FDG,Precuneus,0.0,0.082,110,
+Amyloid,Hippocampus,0.0,0.391,110,
+APOE4,FDG,0.0,0.16,110,
+Putamen,PCC,0.0,0.45,110,
